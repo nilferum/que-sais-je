@@ -2,6 +2,7 @@ dist/
 .astro/
 node_modules/
 public/
+scripts/
 package-lock.json
 pnpm-lock.yaml
 yarn.lock

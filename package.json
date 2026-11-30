@@ -5,8 +5,8 @@
   "private": true,
   "scripts": {
     "dev": "astro dev",
-    "subset": "python scripts/subset-font.py",
-    "prebuild": "python scripts/subset-font.py || echo [subset] skipped - using committed woff2",
+    "subset": "node scripts/subset-font.js",
+    "prebuild": "node scripts/subset-font.js",
     "build": "astro build",
     "preview": "astro preview",
     "astro": "astro",
@@ -25,6 +25,7 @@
   "devDependencies": {
     "@astrojs/sitemap": "^3.7.2",
     "prettier": "^3.8.3",
-    "prettier-plugin-astro": "^0.14.1"
+    "prettier-plugin-astro": "^0.14.1",
+    "subset-font": "^2.9.0"
   }
 }
